@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Restricted Border Zone",
+    "description": "This is a sensitive military area with restricted access. Please leave immediately.",
+    "warningRadius": 100,
+    "coordinates": [
+      [34.5, 74.5],
+      [34.6, 74.7],
+      [34.5, 74.9],
+      [34.4, 74.7]
+    ]
+  },
+  {
+    "name": "Sensitive Area",
+    "description": "You have entered an area with a high security presence. Be aware of your surroundings.",
+    "warningRadius": 100,
+    "coordinates": [
+      [34.1, 74.8],
+      [34.2, 75.0],
+      [34.0, 75.1]
+    ]
+  }
+]

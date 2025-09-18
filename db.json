@@ -1,0 +1,584 @@
+{
+  "alerts": [
+    {
+      "id": 1757879046813,
+      "type": "panic",
+      "location": {
+        "lat": 34.2,
+        "lng": 75
+      },
+      "touristId": null,
+      "phone": null,
+      "status": "resolved",
+      "assignedTo": "officer-1",
+      "timestamp": "2025-09-14T19:44:06.813Z",
+      "message": "Panic button pressed (visible)",
+      "priority": "normal",
+      "resolvedAt": "2025-09-15T09:13:45.670Z"
+    },
+    {
+      "id": 1757916017446,
+      "type": "panic",
+      "location": {
+        "lat": 34.2,
+        "lng": 75
+      },
+      "touristId": "T1234",
+      "phone": null,
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-15T06:00:17.446Z",
+      "message": "Panic button pressed (visible)",
+      "priority": "normal",
+      "resolvedAt": "2025-09-15T09:13:57.728Z"
+    },
+    {
+      "id": 1757928091933,
+      "type": "panic",
+      "location": {
+        "lat": 12.8844375,
+        "lng": 77.6197265
+      },
+      "touristId": null,
+      "phone": null,
+      "status": "resolved",
+      "assignedTo": "officer-1",
+      "timestamp": "2025-09-15T09:21:31.933Z",
+      "message": "Panic button pressed (visible)",
+      "priority": "normal",
+      "resolvedAt": "2025-09-15T09:22:10.161Z"
+    },
+    {
+      "id": 1757929049606,
+      "type": "panic",
+      "location": {
+        "lat": 34.1111,
+        "lng": 75
+      },
+      "touristId": "T1234",
+      "phone": "+91 9901901072",
+      "status": "resolved",
+      "priority": "high",
+      "highRiskZone": "Sensitive Area",
+      "timestamp": "2025-09-15T09:37:29.606Z",
+      "message": "No response to automated check-in in high-risk zone.",
+      "resolvedAt": "2025-09-15T09:39:43.945Z"
+    },
+    {
+      "id": 1757929205443,
+      "type": "panic",
+      "location": {
+        "lat": 34.1111,
+        "lng": 75
+      },
+      "touristId": null,
+      "phone": null,
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-15T09:40:05.443Z",
+      "message": "Panic button pressed (visible)",
+      "priority": "high",
+      "highRiskZone": "Sensitive Area",
+      "resolvedAt": "2025-09-15T09:40:30.323Z"
+    },
+    {
+      "id": 1757929225669,
+      "type": "panic",
+      "location": {
+        "lat": 34.1111,
+        "lng": 75
+      },
+      "touristId": null,
+      "phone": null,
+      "status": "resolved",
+      "assignedTo": "officer-1",
+      "timestamp": "2025-09-15T09:40:25.669Z",
+      "message": "Panic button pressed (visible)",
+      "priority": "high",
+      "highRiskZone": "Sensitive Area",
+      "resolvedAt": "2025-09-15T17:30:17.401Z"
+    },
+    {
+      "id": 1757957447815,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": null,
+      "phone": null,
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-15T17:30:47.815Z",
+      "message": "Panic button pressed (visible)",
+      "priority": "high",
+      "highRiskZone": "Sensitive Area",
+      "resolvedAt": "2025-09-15T17:31:17.411Z"
+    },
+    {
+      "id": 1758021814252,
+      "type": "panic",
+      "location": {
+        "lat": 34.08,
+        "lng": 74.79
+      },
+      "touristId": null,
+      "phone": null,
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T11:23:34.252Z",
+      "message": "Panic button pressed (visible)",
+      "priority": "normal",
+      "resolvedAt": "2025-09-16T11:25:59.225Z"
+    },
+    {
+      "id": 1758021821338,
+      "type": "panic",
+      "location": {
+        "lat": 34.08,
+        "lng": 74.79
+      },
+      "touristId": null,
+      "phone": null,
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T11:23:41.338Z",
+      "message": "Panic button pressed (visible)",
+      "priority": "normal",
+      "resolvedAt": "2025-09-16T11:25:44.497Z"
+    },
+    {
+      "id": 1758021837911,
+      "type": "panic",
+      "location": {
+        "lat": 12.8844335,
+        "lng": 77.6197398
+      },
+      "touristId": null,
+      "phone": null,
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T11:23:57.911Z",
+      "message": "Panic button pressed (visible)",
+      "priority": "normal",
+      "resolvedAt": "2025-09-16T11:25:28.908Z"
+    },
+    {
+      "id": 1758029832798,
+      "type": "panic",
+      "location": {
+        "lat": 12.8844367,
+        "lng": 77.6197653
+      },
+      "touristId": "T1234",
+      "message": "Manual panic button pressed.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T13:37:12.798Z",
+      "priority": "normal"
+    },
+    {
+      "id": 1758030112173,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "Responded \"No\" to safety check in restricted zone.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T13:41:52.173Z",
+      "priority": "high"
+    },
+    {
+      "id": 1758030420873,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "Manual panic button pressed.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T13:47:00.873Z",
+      "priority": "normal"
+    },
+    {
+      "id": 1758030620469,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "Responded \"No\" to safety check in restricted zone.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T13:50:20.469Z",
+      "priority": "high"
+    },
+    {
+      "id": 1758030743499,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "Manual panic button pressed.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T13:52:23.499Z",
+      "priority": "normal"
+    },
+    {
+      "id": 1758030769893,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "Responded \"No\" to safety check in restricted zone.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T13:52:49.893Z",
+      "priority": "high"
+    },
+    {
+      "id": 1758031390908,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "Responded \"No\" to safety check in restricted zone.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T14:03:10.908Z",
+      "priority": "high"
+    },
+    {
+      "id": 1758032370320,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "Responded \"No\" to safety check in restricted zone.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T14:19:30.320Z",
+      "priority": "high"
+    },
+    {
+      "id": 1758032419734,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "Manual panic button pressed.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T14:20:19.734Z",
+      "priority": "normal"
+    },
+    {
+      "id": 1758034180182,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "1234",
+      "message": "Responded \"No\" to safety check in restricted zone.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T14:49:40.182Z",
+      "priority": "high"
+    },
+    {
+      "id": 1758034202442,
+      "type": "panic",
+      "location": {
+        "lat": 34.08,
+        "lng": 74.79
+      },
+      "touristId": "1234",
+      "message": "Manual panic button pressed.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T14:50:02.442Z",
+      "priority": "normal"
+    },
+    {
+      "id": 1758044594966,
+      "type": "panic",
+      "location": {
+        "lat": 34.08,
+        "lng": 74.79
+      },
+      "touristId": "Unknown",
+      "message": "Manual panic button pressed.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T17:43:14.966Z",
+      "priority": "normal"
+    },
+    {
+      "id": 1758044624076,
+      "type": "panic",
+      "location": {
+        "lat": 34.08,
+        "lng": 74.79
+      },
+      "touristId": "Unknown",
+      "message": "Manual panic button pressed.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-16T17:43:44.076Z",
+      "priority": "normal"
+    },
+    {
+      "id": 1758126054205,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "No response to safety check in restricted zone.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-17T16:20:54.205Z",
+      "priority": "high"
+    },
+    {
+      "id": 1758126653690,
+      "type": "panic",
+      "location": {
+        "lat": 34.1008,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "Responded \"No\" to safety check in restricted zone.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-17T16:30:53.690Z",
+      "priority": "high"
+    },
+    {
+      "id": 1758200413655,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "No response to safety check in restricted zone.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-18T13:00:13.655Z",
+      "priority": "high"
+    },
+    {
+      "id": 1758200472637,
+      "type": "panic",
+      "location": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "touristId": "Unknown",
+      "message": "No response to safety check in restricted zone.",
+      "status": "resolved",
+      "assignedTo": null,
+      "timestamp": "2025-09-18T13:01:12.637Z",
+      "priority": "high"
+    },
+    {
+      "id": 1758201308761,
+      "type": "panic",
+      "location": {
+        "lat": 34.1008,
+        "lng": 74.8
+      },
+      "touristId": "T73913",
+      "message": "Manual panic button pressed.",
+      "status": "active",
+      "assignedTo": null,
+      "timestamp": "2025-09-18T13:15:08.761Z",
+      "priority": "normal"
+    },
+    {
+      "id": 1758201318116,
+      "type": "panic",
+      "location": {
+        "lat": 34.1008,
+        "lng": 74.8
+      },
+      "touristId": "Unknown",
+      "message": "Manual panic button pressed.",
+      "status": "active",
+      "assignedTo": null,
+      "timestamp": "2025-09-18T13:15:18.116Z",
+      "priority": "normal"
+    }
+  ],
+  "users": [],
+  "cctvs": [],
+  "monitoringEvents": [
+    {
+      "id": "T1234-1757928866755",
+      "touristId": "T1234",
+      "phone": "+91 9901901072",
+      "zoneName": "Sensitive Area",
+      "zoneDescription": "You have entered an area with a high security presence. Be aware of your surroundings.",
+      "entryTimestamp": "2025-09-15T09:34:26.755Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 34.1111,
+        "lng": 75
+      },
+      "checkinSentAt": "2025-09-15T09:35:29.567Z",
+      "resolvedAt": "2025-09-16T14:03:01.388Z"
+    },
+    {
+      "id": 1758029789483,
+      "touristId": "Unknown",
+      "zoneName": "N/A",
+      "entryTimestamp": "2025-09-16T13:36:29.483Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 12.884458,
+        "lng": 77.6197958
+      },
+      "resolvedAt": "2025-09-16T14:03:02.762Z"
+    },
+    {
+      "id": 1758029903863,
+      "touristId": "Unknown",
+      "zoneName": "N/A",
+      "entryTimestamp": "2025-09-16T13:38:23.863Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "resolvedAt": "2025-09-16T14:03:05.209Z"
+    },
+    {
+      "id": 1758032214824,
+      "touristId": "1232",
+      "zoneName": "N/A",
+      "entryTimestamp": "2025-09-16T14:16:54.824Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 34.08,
+        "lng": 74.79
+      },
+      "resolvedAt": "2025-09-16T14:17:14.572Z"
+    },
+    {
+      "id": 1758032351466,
+      "touristId": "1232",
+      "zoneName": "N/A",
+      "entryTimestamp": "2025-09-16T14:19:11.466Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 34.08,
+        "lng": 74.79
+      },
+      "resolvedAt": "2025-09-16T14:19:18.200Z"
+    },
+    {
+      "id": 1758034062095,
+      "touristId": "1234",
+      "zoneName": "N/A",
+      "entryTimestamp": "2025-09-16T14:47:42.095Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 34.08,
+        "lng": 74.79
+      },
+      "resolvedAt": "2025-09-16T14:48:07.514Z"
+    },
+    {
+      "id": 1758034114612,
+      "touristId": "1234",
+      "zoneName": "N/A",
+      "entryTimestamp": "2025-09-16T14:48:34.612Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "resolvedAt": "2025-09-16T14:49:13.261Z"
+    },
+    {
+      "id": 1758125827740,
+      "touristId": "T1234",
+      "zoneName": "N/A",
+      "entryTimestamp": "2025-09-17T16:17:07.740Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 12.8844368,
+        "lng": 77.6197343
+      },
+      "resolvedAt": "2025-09-17T16:19:18.581Z"
+    },
+    {
+      "id": 1758125937091,
+      "touristId": "T1234",
+      "zoneName": "N/A",
+      "entryTimestamp": "2025-09-17T16:18:57.091Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 34.08,
+        "lng": 74.79
+      },
+      "resolvedAt": "2025-09-17T16:57:08.680Z"
+    },
+    {
+      "id": 1758200582645,
+      "touristId": "Unknown",
+      "zoneName": "N/A",
+      "entryTimestamp": "2025-09-18T13:03:02.645Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "resolvedAt": "2025-09-18T13:03:29.487Z"
+    },
+    {
+      "id": 1758200935637,
+      "touristId": "T73913",
+      "zoneName": "N/A",
+      "entryTimestamp": "2025-09-18T13:08:55.637Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 34.1,
+        "lng": 74.9
+      },
+      "resolvedAt": "2025-09-18T13:09:22.077Z"
+    },
+    {
+      "id": 1758201053419,
+      "touristId": "T73913",
+      "zoneName": "N/A",
+      "entryTimestamp": "2025-09-18T13:10:53.419Z",
+      "status": "resolved",
+      "lastLocation": {
+        "lat": 34.08,
+        "lng": 74.79
+      },
+      "resolvedAt": "2025-09-18T13:11:19.288Z"
+    }
+  ]
+}
