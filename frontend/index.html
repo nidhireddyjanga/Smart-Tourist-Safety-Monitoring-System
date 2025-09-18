@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Tourist ID Platform - Secure Portal</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-passport"></i>
+                <span>Digital Tourist ID</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <div class="hero-content">
+                <h1>Secure Digital Tourist ID Platform</h1>
+                <p>Blockchain-based identification system for seamless and secure tourist verification</p>
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Secure & Encrypted</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-link"></i>
+                        <span>Blockchain Verified</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Time-Limited Access</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Login/Register Container -->
+        <div class="auth-container">
+            <div class="auth-tabs">
+                <button class="tab-btn active" onclick="switchTab('login')">
+                    <i class="fas fa-sign-in-alt"></i> Login
+                </button>
+                <button class="tab-btn" onclick="switchTab('register')">
+                    <i class="fas fa-user-plus"></i> Register
+                </button>
+            </div>
+
+            <!-- Login Form -->
+            <div id="loginForm" class="auth-form active">
+                <h2>Access Your Digital ID</h2>
+                <form id="loginFormSubmit">
+                    <div class="form-group">
+                        <label for="loginId">Tourist ID / Passport Number</label>
+                        <div class="input-group">
+                            <i class="fas fa-id-card"></i>
+                            <input type="text" id="loginId" name="loginId" required placeholder="Enter your ID">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <div class="input-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="loginPassword" name="loginPassword" required placeholder="Enter password">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginOtp">OTP (One-Time Password)</label>
+                        <div class="input-group">
+                            <i class="fas fa-mobile-alt"></i>
+                            <input type="text" id="loginOtp" name="loginOtp" placeholder="Enter OTP">
+                            <button type="button" class="otp-btn" onclick="sendOTP('login')">Send OTP</button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="remember">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" class="forgot-link">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-sign-in-alt"></i> Login to Portal
+                    </button>
+                </form>
+
+                <div class="divider">
+                    <span>OR</span>
+                </div>
+
+                <div class="alt-login">
+                    <button class="alt-btn aadhaar-btn" onclick="aadhaarLogin()">
+                        <i class="fas fa-fingerprint"></i> Login with Aadhaar
+                    </button>
+                    <button class="alt-btn passport-btn" onclick="passportScan()">
+                        <i class="fas fa-qrcode"></i> Scan Passport
+                    </button>
+                </div>
+            </div>
+
+            <!-- Registration Form -->
+            <div id="registerForm" class="auth-form">
+                <h2>Generate Digital Tourist ID</h2>
+                <form id="registerFormSubmit">
+                    <!-- Personal Information -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-user"></i> Personal Information</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="dateOfBirth">Date of Birth</label>
+                                <input type="date" id="dateOfBirth" name="dateOfBirth" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="nationality">Nationality</label>
+                                <select id="nationality" name="nationality" required>
+                                    <option value="">Select Country</option>
+                                    <option value="US">United States</option>
+                                    <option value="UK">United Kingdom</option>
+                                    <option value="CA">Canada</option>
+                                    <option value="AU">Australia</option>
+                                    <option value="DE">Germany</option>
+                                    <option value="FR">France</option>
+                                    <option value="JP">Japan</option>
+                                    <option value="CN">China</option>
+                                    <option value="IN">India</option>
+                                    <!-- Add more countries as needed -->
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- KYC Documents -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-file-alt"></i> KYC Documents</h3>
+                        
+                        <div class="form-group">
+                            <label for="passportNumber">Passport Number</label>
+                            <input type="text" id="passportNumber" name="passportNumber" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="aadhaarNumber">Aadhaar Number (Indian Citizens)</label>
+                            <input type="text" id="aadhaarNumber" name="aadhaarNumber" placeholder="Optional for foreign tourists">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="documentUpload">Upload Passport/ID</label>
+                            <div class="file-upload">
+                                <input type="file" id="documentUpload" name="documentUpload" accept="image/*,.pdf">
+                                <label for="documentUpload">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <span>Choose file or drag here</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Trip Information -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-plane"></i> Trip Information</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="arrivalDate">Arrival Date</label>
+                                <input type="date" id="arrivalDate" name="arrivalDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="departureDate">Departure Date</label>
+                                <input type="date" id="departureDate" name="departureDate" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="entryPoint">Entry Point</label>
+                            <select id="entryPoint" name="entryPoint" required>
+                                <option value="">Select Entry Point</option>
+                                <option value="DEL">Indira Gandhi International Airport (Delhi)</option>
+                                <option value="BOM">Chhatrapati Shivaji International Airport (Mumbai)</option>
+                                <option value="BLR">Kempegowda International Airport (Bangalore)</option>
+                                <option value="MAA">Chennai International Airport</option>
+                                <option value="CCU">Netaji Subhas Chandra Bose Airport (Kolkata)</option>
+                                <option value="HYD">Rajiv Gandhi International Airport (Hyderabad)</option>
+                                <option value="COK">Cochin International Airport</option>
+                                <option value="GOI">Goa International Airport</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="itinerary">Trip Itinerary</label>
+                            <textarea id="itinerary" name="itinerary" rows="3" placeholder="Enter your planned destinations and activities"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Emergency Contacts -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-phone-alt"></i> Emergency Contacts</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="emergencyName">Contact Name</label>
+                                <input type="text" id="emergencyName" name="emergencyName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="emergencyPhone">Contact Phone</label>
+                                <input type="tel" id="emergencyPhone" name="emergencyPhone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emergencyRelation">Relationship</label>
+                            <input type="text" id="emergencyRelation" name="emergencyRelation" placeholder="e.g., Spouse, Parent, Friend">
+                        </div>
+                    </div>
+
+                    <!-- Account Security -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-shield-alt"></i> Account Security</h3>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="password">Password</label>
+                                <input type="password" id="password" name="password" required>
+                                <div class="password-strength" id="passwordStrength"></div>
+                            </div>
+                            <div class="form-group">
+                                <label for="confirmPassword">Confirm Password</label>
+                                <input type="password" id="confirmPassword" name="confirmPassword" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phoneNumber">Phone Number (for OTP)</label>
+                            <input type="tel" id="phoneNumber" name="phoneNumber" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="terms" required>
+                            <span>I agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a></span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-id-badge"></i> Generate Digital ID
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Info Section -->
+        <div class="info-section">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Register</h3>
+                    <p>Provide your passport/Aadhaar details and trip information</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Verify</h3>
+                    <p>Complete KYC verification through secure blockchain validation</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Get ID</h3>
+                    <p>Receive your digital tourist ID valid for your trip duration</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Travel</h3>
+                    <p>Use your ID at hotels, checkpoints, and tourist locations</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Digital Tourist ID</h4>
+                <p>A secure blockchain-based platform for tourist identification and verification across India.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Support</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> +91-1800-XXX-XXXX</p>
+                <p><i class="fas fa-envelope"></i> support@digitaltouristid.gov.in</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Digital Tourist ID Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay">
+        <div class="spinner"></div>
+        <p>Processing your request...</p>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('successModal')">&times;</span>
+            <i class="fas fa-check-circle success-icon"></i>
+            <h2>Success!</h2>
+            <p id="successMessage">Your digital tourist ID has been generated successfully.</p>
+            <button class="modal-btn" onclick="closeModal('successModal')">Continue</button>
+        </div>
+    </div>
+
+    <!-- Error Modal -->
+    <div id="errorModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('errorModal')">&times;</span>
+            <i class="fas fa-times-circle error-icon"></i>
+            <h2>Error</h2>
+            <p id="errorMessage">An error occurred. Please try again.</p>
+            <button class="modal-btn" onclick="closeModal('errorModal')">OK</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
