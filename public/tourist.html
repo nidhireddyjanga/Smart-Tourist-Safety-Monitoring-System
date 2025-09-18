@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Tourist Safety - App</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <div id="app">
+    <header><h1>Tourist Safety</h1></header>
+    <main>
+      <div id="map" style="height: 50vh;"></div>
+      <div class="controls">
+        <label>Tourist ID: <input id="touristId" placeholder="T12345" /></label>
+        <button id="panicBtn" class="panic">Send Panic</button>
+        <div id="status"></div>
+      </div>
+    </main>
+  </div>
+
+  <div id="warning-modal" class="modal-overlay" style="display: none;">
+    <div class="modal-content">
+      <h3 class="modal-title-warning">⚠️ Proximity Warning ⚠️</h3>
+      <p id="warning-modal-text"></p>
+      <div class="modal-actions">
+        <button class="modal-btn ok" onclick="document.getElementById('warning-modal').style.display='none'">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="checkin-modal" class="modal-overlay" style="display: none;">
+    <div class="modal-content">
+      <h3 class="modal-title-warning">Safety Check</h3>
+      <p>You have entered a restricted zone. Are you okay?</p>
+      <div class="modal-actions">
+        <button id="yesBtn" class="modal-btn ok">Yes</button>
+        <button id="noBtn" class="modal-btn help">No</button>
+      </div>
+    </div>
+  </div>
+  
+  <audio id="alert-sound" src="https://storage.googleapis.com/gemini-prod-us-central1-820523030545/prompt_images/alert_sound.mp3" preload="auto"></audio>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
